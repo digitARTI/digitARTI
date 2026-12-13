@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><b>Software su misura, costruito con agenti AI.</b></p>
+<p align="center"><b>Human in the loop, agents in the build.</b></p>
 
 Sono Sandro. Con digitARTI sviluppo strumenti open source per tre aree: agenti AI, accessibilità e utility. Lavoro con agenti di programmazione nel ciclo di sviluppo e pubblico qui il codice.
 
