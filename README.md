@@ -5,9 +5,9 @@
   </picture>
 </p>
 
-<p align="center"><b>Human in the loop, agents in the build.</b></p>
+<p align="center"><b>Tool open source, con un'attenzione particolare all'accessibilità.</b></p>
 
-Sono Sandro. Con digitARTI sviluppo strumenti open source per tre aree: agenti AI, accessibilità e utility. Lavoro con agenti di programmazione nel ciclo di sviluppo e pubblico qui il codice.
+Sono Sandro. Con digitARTI sviluppo tool open source in tre aree: accessibilità, strumenti per sviluppatori e utility. Il codice è tutto qui.
 
 ## Accessibilità
 
@@ -16,7 +16,7 @@ Sono Sandro. Con digitARTI sviluppo strumenti open source per tre aree: agenti A
 | [Grillo](https://github.com/digitARTI/Grillo) | Screen reader e assistente vocale per Windows | Python · GPL-3.0 |
 | [Arnia](https://github.com/digitARTI/Arnia) | Builder di agenti AI da template o moduli, accessibile da screen reader · macOS e Windows | TypeScript |
 
-## Agenti AI e tooling
+## Strumenti per sviluppatori
 
 | Progetto | Cosa fa | Stack |
 |---|---|---|
